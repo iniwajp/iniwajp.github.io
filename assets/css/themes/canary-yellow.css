@@ -1,0 +1,51 @@
+:root {
+	--back-color: rgb(255, 239, 108);
+	--text-color: rgb(75, 86, 88);
+	--surface-color: #fffef5;
+	--body-text-color: #2f383a;
+	--muted-color: #5f6c6f;
+	--border-color: rgba(75, 86, 88, 0.2);
+	--accent-bg: rgba(75, 86, 88, 0.08);
+	--inline-code-bg: rgba(75, 86, 88, 0.1);
+	--code-bg: #2f383a;
+	--code-text: #f6f4e8;
+	--link-color: #264850;
+	--link-hover-color: #122428;
+	--badge-bg: rgba(255, 239, 108, 0.55);
+	--badge-text: #2f383a;
+	--card-shadow: 0 2px 12px rgba(75, 86, 88, 0.08);
+}
+@media (prefers-color-scheme: dark) {
+	:root {
+		--back-color: #4B5658;
+		--text-color: #ffef6c;
+		--surface-color: #3c4547;
+		--body-text-color: #f3f1e7;
+		--muted-color: #c2cbc9;
+		--border-color: rgba(255, 239, 108, 0.24);
+		--accent-bg: rgba(255, 239, 108, 0.1);
+		--inline-code-bg: rgba(255, 239, 108, 0.14);
+		--code-bg: #252b2c;
+		--code-text: #f3f1e7;
+		--link-color: #ffef6c;
+		--link-hover-color: #fff7ad;
+		--badge-bg: rgba(255, 239, 108, 0.16);
+		--badge-text: #ffef6c;
+		--card-shadow: 0 2px 14px rgba(0, 0, 0, 0.22);
+	}
+}
+
+
+
+
+main {
+	background: var(--back-color);
+	color: var(--text-color);
+}
+
+.icons-social a {
+	color: var(--text-color);
+}
+.icons-social a svg path{
+	fill: var(--text-color);
+}
